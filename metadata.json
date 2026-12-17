@@ -1,0 +1,6 @@
+{
+  "name": "VoxelCraft — Windows 3D Sandbox",
+  "description": "A complete 3D voxel sandbox game with procedural biomes, caves, survival crafting, smelting, day-night cycle, mobs, and creative building.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

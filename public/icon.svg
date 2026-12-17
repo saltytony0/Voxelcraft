@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <rect width="64" height="64" fill="#132018" />
+  <!-- Top grass cap -->
+  <rect x="8" y="8" width="48" height="14" fill="#5da644" />
+  <rect x="8" y="8" width="48" height="4" fill="#73c255" />
+  <rect x="12" y="22" width="8" height="4" fill="#4f9138" />
+  <rect x="28" y="22" width="12" height="6" fill="#4f9138" />
+  <rect x="44" y="22" width="8" height="4" fill="#4f9138" />
+  <!-- Soil / Earth body -->
+  <rect x="8" y="22" width="48" height="34" fill="#7a5337" />
+  <rect x="12" y="26" width="8" height="4" fill="#4f9138" />
+  <rect x="28" y="22" width="12" height="6" fill="#4f9138" />
+  <rect x="44" y="22" width="8" height="4" fill="#4f9138" />
+  <!-- Pixel texture speckles -->
+  <rect x="14" y="34" width="6" height="6" fill="#5e3d26" />
+  <rect x="38" y="36" width="6" height="6" fill="#5e3d26" />
+  <rect x="24" y="44" width="8" height="6" fill="#916443" />
+  <rect x="46" y="46" width="6" height="6" fill="#5e3d26" />
+  <!-- Voxel Pickaxe Emblem Highlight -->
+  <rect x="26" y="29" width="12" height="12" fill="#3de0cf" />
+  <rect x="29" y="32" width="6" height="6" fill="#aef7ef" />
+</svg>
